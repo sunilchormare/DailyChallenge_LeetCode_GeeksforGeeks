@@ -98,6 +98,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1352-product-of-the-last-k-numbers](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1352-product-of-the-last-k-numbers) |
 | [1353-find-resultant-array-after-removing-anagrams](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1353-find-resultant-array-after-removing-anagrams) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1357-apply-discount-every-n-orders](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1386-cinema-seat-allocation) |
 | [1390-four-divisors](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1390-four-divisors) |
@@ -829,6 +830,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1331-rank-transform-of-an-array](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1331-rank-transform-of-an-array) |
 | [1345-jump-game-iv](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1345-jump-game-iv) |
 | [1353-find-resultant-array-after-removing-anagrams](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1353-find-resultant-array-after-removing-anagrams) |
+| [1357-apply-discount-every-n-orders](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1386-cinema-seat-allocation](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1386-cinema-seat-allocation) |
 | [1460-number-of-substrings-containing-all-three-characters](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1460-number-of-substrings-containing-all-three-characters) |
@@ -1802,6 +1804,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0295-find-median-from-data-stream](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/0295-find-median-from-data-stream) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [1352-product-of-the-last-k-numbers](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1357-apply-discount-every-n-orders) |
 | [1622-fancy-sequence](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1622-fancy-sequence) |
 | [1995-finding-pairs-with-a-certain-sum](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/1995-finding-pairs-with-a-certain-sum) |
 | [2023-design-movie-rental-system](https://github.com/sunilchormare/DailyChallenge_LeetCode_GeeksforGeeks/tree/master/2023-design-movie-rental-system) |
